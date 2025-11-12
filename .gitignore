@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# virtualenv
+venv/
+env/
+.venv/
+
+# byte-compiled / IDE
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+
+# database & local data
+*.db
+data/*.db
+data/database.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# archives
+*.zip
+*.tar.gz
+
+# pytest cache
+.pytest_cache/
+
+
